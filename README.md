@@ -52,8 +52,8 @@ git clone https://github.com/ente0/mcpstrike.git
 cd mcpstrike
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -e .
+python3 -m pip install --upgrade pip
+python3 -m pip install -e .
 ```
 
 Install the optional standalone backend in the same environment:
